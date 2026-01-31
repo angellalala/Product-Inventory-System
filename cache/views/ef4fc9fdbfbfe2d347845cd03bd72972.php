@@ -1,53 +1,53 @@
 <?php $__env->startSection('content'); ?>
 
-<div class="container">
+<div class="page-header">
+    <h1>Product Inventory System</h1>
+    <p>Manage your products efficiently</p>
+</div>
 
-    <div class="top-bar">
-        <a href="index.php?page=create" class="btn btn-primary">
-            Add Product
-        </a>
-
-        <div class="search-box">
-            <input type="text" id="search" placeholder="Search products..." />
+<div class="content-wrapper">
+    
+    <div class="search-action-bar">
+        <div class="search-container">
+            <div class="search-wrapper">
+                <input type="text" id="search" placeholder="Search products..." />
+            </div>
         </div>
+        <a href="index.php?page=create" class="btn btn-add">Add Product</a>
     </div>
 
+    <div class="products-container">
+        <div class="products-header">
+            <div>NAME</div>
+            <div>CATEGORY</div>
+            <div>PRICE</div>
+            <div>QUANTITY</div>
+            <div>DESCRIPTION</div>
+            <div>ACTION</div>
+        </div>
 
-    <table>
-        <thead>
-            <tr>
-                <th>Name</th>
-                <th>Category</th>
-                <th>Price</th>
-                <th>Quantity</th>
-                <th>Description</th>
-                <th>Action</th>
-            </tr>
-        </thead>
-
-        <tbody id="searchResults">
+        <div id="searchResults">
             <?php $__currentLoopData = $products; $__env->addLoop($__currentLoopData); foreach($__currentLoopData as $p): $__env->incrementLoopIndices(); $loop = $__env->getLastLoop(); ?>
-                <tr>
-                    <td><?php echo e($p['name']); ?></td>
-                    <td><?php echo e($p['category']); ?></td>
-                    <td><?php echo e($p['price']); ?></td>
-                    <td><?php echo e($p['quantity']); ?></td>
-                    <td><?php echo e($p['description']); ?></td>
-                    <td class="table-actions">
-                        <a href="index.php?page=edit&id=<?php echo e($p['id']); ?>" class="btn btn-warning">Edit</a>
-
-                        <form action="index.php?page=delete" method="POST">
+                <div class="product-row">
+                    <div class="product-name"><?php echo e($p['name']); ?></div>
+                    <div class="product-category"><?php echo e($p['category']); ?></div>
+                    <div class="product-price"><?php echo e($p['price']); ?></div>
+                    <div class="product-quantity"><?php echo e($p['quantity']); ?></div>
+                    <div class="product-description"><?php echo e($p['description']); ?></div>
+                    <div class="product-actions">
+                        <a href="index.php?page=edit&id=<?php echo e($p['id']); ?>" class="btn btn-edit">Edit</a>
+                        <form action="index.php?page=delete" method="POST" style="display:inline;">
                             <input type="hidden" name="id" value="<?php echo e($p['id']); ?>">
-                            <button type="submit" class="btn btn-danger"
+                            <button type="submit" class="btn btn-delete"
                                 onclick="return confirm('Delete this product?')">
                                 Delete
                             </button>
                         </form>
-                    </td>
-                </tr>
+                    </div>
+                </div>
             <?php endforeach; $__env->popLoop(); $loop = $__env->getLastLoop(); ?>
-        </tbody>
-    </table>
+        </div>
+    </div>
 
 </div>
 

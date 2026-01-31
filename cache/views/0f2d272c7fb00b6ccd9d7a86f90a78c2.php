@@ -2,12 +2,10 @@
 <html>
 <head>
     <title>Product Inventory System</title>
-    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/style.css?v=<?php echo e(time()); ?>">
 </head>
 
 <body>
-
-    <h1>Product Inventory System</h1>
 
     <?php echo $__env->yieldContent('content'); ?>
 
