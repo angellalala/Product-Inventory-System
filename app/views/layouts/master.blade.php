@@ -6,10 +6,7 @@
 </head>
 
 <body>
-
     @yield('content')
-
-
     <script src="assets/js/script.js"></script>
 </body>
 </html>

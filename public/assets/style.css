@@ -1,6 +1,3 @@
-/* ==============================
-   GLOBAL RESET
-============================== */
 * {
     margin: 0;
     padding: 0;
@@ -14,9 +11,8 @@ body {
     padding: 0;
 }
 
-/* ==============================
-   HEADER SECTION
-============================== */
+/*   HEADER SECTION */
+
 .page-header {
     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
     color: white;
@@ -35,18 +31,14 @@ body {
     opacity: 0.9;
 }
 
-/* ==============================
-   MAIN CONTENT WRAPPER
-============================== */
+/* MAIN CONTENT WRAPPER */
 .content-wrapper {
     background-color: #f5f5f5;
     min-height: calc(100vh - 160px);
     padding: 30px;
 }
 
-/* ==============================
-   SEARCH AND ACTION BAR
-============================== */
+/* SEARCH AND ACTION BAR */
 .search-action-bar {
     display: flex;
     justify-content: space-between;
@@ -92,9 +84,7 @@ body {
     opacity: 0.5;
 }
 
-/* ==============================
-   BUTTONS
-============================== */
+/*BUTTONS*/
 .btn {
     padding: 14px 28px;
     border-radius: 10px;
@@ -152,9 +142,7 @@ body {
     transform: translateY(-1px);
 }
 
-/* ==============================
-   PRODUCT TABLE/CARD LAYOUT
-============================== */
+/*  PRODUCT TABLE/CARD LAYOUT */
 .products-container {
     background: white;
     border-radius: 16px;
@@ -193,9 +181,7 @@ body {
     border-bottom: none;
 }
 
-/* ==============================
-   PRODUCT FIELDS
-============================== */
+/*PRODUCT FIELDS */
 .product-name {
     font-weight: 600;
     font-size: 16px;
@@ -245,9 +231,7 @@ body {
     justify-content: flex-start;
 }
 
-/* ==============================
-   FORM STYLING
-============================== */
+/* FORM STYLING */
 .form-container {
     max-width: 600px;
     margin: 30px auto;
@@ -346,9 +330,7 @@ body {
     border-color: #198754;
 }
 
-/* ==============================
-   RESPONSIVE DESIGN
-============================== */
+/* RESPONSIVE DESIGN */
 @media (max-width: 1024px) {
 
     .products-header,
