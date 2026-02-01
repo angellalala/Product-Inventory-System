@@ -12,8 +12,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
         const query = this.value.trim();
 
-
-
         fetch("index.php?page=search&q=" + encodeURIComponent(query))
             .then(response => response.text())
             .then(data => {

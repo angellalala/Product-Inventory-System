@@ -9,6 +9,7 @@
             <div class="product-actions">
                 <a href="index.php?page=edit&id=<?php echo e($p['id']); ?>" class="btn btn-edit">Edit</a>
                 <form action="index.php?page=delete" method="POST" style="display:inline;">
+                    <input type="hidden" name="csrf" value="<?php echo e($_SESSION['csrf']); ?>">
                     <input type="hidden" name="id" value="<?php echo e($p['id']); ?>">
                     <button type="submit" class="btn btn-delete" onclick="return confirm('Delete this product?')">
                         Delete

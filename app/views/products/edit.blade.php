@@ -6,7 +6,7 @@
     <h2>Edit Product</h2>
 
     <form action="index.php?page=update&id={{ $product['id'] }}" method="POST">
-        
+        <input type="hidden" name="csrf" value="{{ $_SESSION['csrf'] }}">
         <div class="form-group">
             <label for="name">Product Name *</label>
             <input type="text" id="name" name="name" value="{{ $product['name'] }}" placeholder="Enter product name" required>

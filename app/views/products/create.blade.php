@@ -6,7 +6,7 @@
     <h2>Add New Product</h2>
 
     <form method="POST" action="index.php?page=store">
-        
+        <input type="hidden" name="csrf" value="{{ $_SESSION['csrf'] }}">
         <div class="form-group">
             <label for="name">Product Name *</label>
             <input type="text" id="name" name="name" placeholder="Enter product name" required>
