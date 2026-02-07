@@ -2,6 +2,10 @@
 
 A Full-Stack PHP Product Inventory System built with a custom MVC architecture and integrated with Laravel's Blade Templating Engine. This application provides secure product management and user authentication features.
 
+## Live Demo
+
+Check out the live version of the application: [Product Inventory System](https://student.bicnepal.edu.np/~np02cs4a240033/public/index.php?page=login)
+
 ##  Features
 
 -   **Product Management**
@@ -60,14 +64,11 @@ composer install
 ### 4. Configuration
 Ensure your database connection settings in `app/config/db.php` match your environment:
 ```php
-$host = "";
-$user = "";
-$pass = ""; 
-$db = "";
+$host = "localhost";
+$user = "np02cs4a240033";
+$pass = "tsiQ4UtURW";
+$db = "np02cs4a240033";
 ```
-
-### 5. Run the Application
-
 
 ##  Project Structure
 
